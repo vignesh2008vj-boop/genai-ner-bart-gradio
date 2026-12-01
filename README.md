@@ -1,5 +1,6 @@
 # Development of a Named Entity Recognition (NER) Prototype Using a Fine-Tuned BART Model and Gradio Framework
-
+## NAME :Vignesh vj
+## REG NUM : 212225230299
 ## AIM:
 To design and develop a prototype application for Named Entity Recognition (NER) by leveraging a fine-tuned BART/BERT model (`dslim/bert-base-NER`) and deploying the application using the Gradio framework for user interaction and evaluation.
 
